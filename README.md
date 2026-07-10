@@ -1,6 +1,28 @@
 ## Hi there 👋
 # 💫 About Me:
-# 👋 Hi, I'm Arpit Singh<br><br>I'm a BCA graduate and an aspiring Software Developer from India. I enjoy building practical applications and continuously improving my programming skills through hands-on projects.<br><br>### 💻 What I'm Learning<br><br>* C# & ASP.NET Core<br>* Data Structures & Algorithms<br>* REST APIs<br>* SQL & Database Design<br>* Git & GitHub<br><br>### 🚀 Tech Stack<br><br>* **Languages:** C#, C++, Python, JavaScript, Lua<br>* **Frontend:** HTML, CSS<br>* **Backend:** ASP.NET Core<br>* **Database:** SQL<br>* **Tools:** Git, GitHub, VS Code<br><br>### 🎯 Current Goal<br><br>I'm focused on becoming job-ready by building real-world projects, strengthening my DSA knowledge, and contributing to open-source whenever possible.<br><br>### 📫 Connect with Me<br><br>Feel free to explore my repositories and connect with me. I'm always open to learning, collaborating, and improving as a developer.<br>
+## 👋 Hi, I'm Arpit Singh
+
+I'm a BCA graduate and an aspiring Python Developer from India, passionate about building practical software that solves real-world problems.
+
+💻 I enjoy creating automation tools, APIs, and backend applications while continuously improving my problem-solving and development skills through hands-on projects.
+
+### 🌱 Currently Learning
+- Python
+- Flask & FastAPI
+- SQL
+- REST APIs
+- Git & GitHub
+
+### 🚀 Current Focus
+- Building production-ready Python projects
+- Strengthening backend development skills
+- Contributing to open-source
+- Preparing for Software Developer roles
+
+### 🎯 Goal
+To become a skilled backend developer by building impactful projects, writing clean code, and learning something new every day.
+
+📫 Feel free to explore my repositories and connect with me!
 
 
 ## 🌐 Socials:
